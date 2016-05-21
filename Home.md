@@ -63,7 +63,7 @@ Welcome to the JAVA1.0 wiki!
  
  Note:  One   should  learn   CDollar  to  focus   on JAVA1.0  Technology.
  ----
- after   that  JAVA  Professionals   will  focus  on  JSHARP Technology
+
  
  of  JDollar  part2. Since  JAVA 1.0  cloud  computing   Technology - JSHARP
  
