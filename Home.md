@@ -4,7 +4,7 @@ Welcome to the JAVA1.0 wiki!
 # JAVA1.0
 -----------
 
-   JAVA 1.0   is used   for  cloud computing  and  it   is    invented   in  JAS and  CDolar P.L by    wilmix  jemin  j  
+   JAVA 1.0   is used   for  cloud computing  and  it   is    invented   in  JAS and  WEB P.L by    wilmix  jemin  j  
    
    at  year  2014.  AND  JAVA1.0   is  the   Part  of  SRGX  Section.
    
@@ -69,7 +69,7 @@ Welcome to the JAVA1.0 wiki!
  
  
  
- Note:  One   should  learn   CDollar  to  focus   on JAVA1.0  Programming Language.
+ Note:  One   should  learn   WEB  to  focus   on JAVA1.0  Programming Language.
  ----
 
  for  JAS  part2. Since  JAVA 1.0  cloud  computing   Technology - JSHARP
@@ -110,13 +110,13 @@ JAVA.out.writeln("\t"+i);
  
  
  
- Compilation   for  Cloud  JAVA1.0
+ Compilation   for   JAVA1.0 
  ---------------------------------
  
  INPUT  and  OUTPUT
  -----------------
  
-root@GALAXY:/media/D/WSITSOFTWARES/JAVAcloud1.1/JAVA1.0# JAVA1.0 abcwilmix.jav
+ JAVA1.0 abcwilmix.jav
 JAVA 1.0 -JIT Techsection1  Compiler Copy right  2014 C All  rights  reserved
       
 
